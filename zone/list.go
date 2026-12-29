@@ -11,7 +11,7 @@ import (
 
 // ListZones enumerates the DNS zones on the server. It lists the zones of the selected partition
 // (DomainDnsZones by default, or the ForestDnsZones/System partition per the zone-selection
-// flags) and, separately, always the forest-wide ForestDnsZones partition — mirroring
+// flags) and, separately, always the forest-wide ForestDnsZones partition - mirroring
 // dnstool.py's --print-zones.
 //
 // Parameters:

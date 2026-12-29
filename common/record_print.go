@@ -82,7 +82,7 @@ func FormatRecord(rec *msdnsp.DNS_RECORD) []string {
 // PrintRecords logs a node's records as a nested tree: each record is a child of the node, and
 // each record's decoded fields are children of that record's "Type" header line. Every field
 // value is coloured blue. The caller supplies the prefix that positions the records beneath their
-// node — the leading whitespace (and any ancestor "│" guides) placed before each record's glyph.
+// node - the leading whitespace (and any ancestor "│" guides) placed before each record's glyph.
 //
 // Parameters:
 //

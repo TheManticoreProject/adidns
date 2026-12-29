@@ -74,6 +74,9 @@ func Setup(opts *Options) (*Context, error) {
 	if err != nil {
 		return nil, fmt.Errorf("creating LDAP session: %w", err)
 	}
+	if !opts.UseLDAPS && !opts.UseKerberos && creds.GetPassword() != "" && !creds.CanPassTheHash() {
+		session.SetNTLMSealing()
+	}
 
 	ok, err := session.Connect()
 	if err != nil {
